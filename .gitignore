@@ -1,0 +1,50 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserdata/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# SPM
+.build/
+Packages/
+Package.resolved
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Archives
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Provisioning
+*.mobileprovision
+*.provisionprofile
+
+# Secrets
+.env
+*.key
+
+# Old build docs/scripts
+5_STEPS.md
+ARCHITECTURE.md
+AUTOFIX.sh
+BUILD_CHECKLIST.md
+BUILD_FIX.md
+BUILD_SUMMARY.md
+DO_THIS_NOW.md
+EXAMPLES.md
+FIX_BUILD_NOW.md
+INDEX.md
+INFOPLIST_SETUP.md
+PROJECT_OVERVIEW.md
+QUICK_START.md
+START_HERE.md
+TROUBLESHOOTING.md
+VISUAL_GUIDE.md
+XCODE_SETUP.md
+fix.sh
+setup.sh

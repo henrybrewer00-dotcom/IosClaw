@@ -1,0 +1,637 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E9FFFB902F6B63D600243B98 /* MLXLLM in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D42F6A000100000002 /* MLXLLM */; };
+		E9FFFB912F6B63D600243B98 /* MLXLMCommon in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D42F6A000100000003 /* MLXLMCommon */; };
+		E9FFFB922F6B63D600243B98 /* MLX in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D42F6A000100000004 /* MLX */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E9C7AEFC2F69028500670AB2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E9C7AEE62F69027F00670AB2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E9C7AEED2F69027F00670AB2;
+			remoteInfo = IphoneClaw;
+		};
+		E9C7AF062F69028500670AB2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E9C7AEE62F69027F00670AB2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E9C7AEED2F69027F00670AB2;
+			remoteInfo = IphoneClaw;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E9C7AEEE2F69027F00670AB2 /* IphoneClaw.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IphoneClaw.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E9C7AEFB2F69028500670AB2 /* IphoneClawTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IphoneClawTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E9C7AF052F69028500670AB2 /* IphoneClawUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IphoneClawUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E9C7AEF02F69027F00670AB2 /* IphoneClaw */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IphoneClaw;
+			sourceTree = "<group>";
+		};
+		E9C7AEFE2F69028500670AB2 /* IphoneClawTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IphoneClawTests;
+			sourceTree = "<group>";
+		};
+		E9C7AF082F69028500670AB2 /* IphoneClawUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IphoneClawUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E9C7AEEB2F69027F00670AB2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9FFFB922F6B63D600243B98 /* MLX in Frameworks */,
+				E9FFFB912F6B63D600243B98 /* MLXLMCommon in Frameworks */,
+				E9FFFB902F6B63D600243B98 /* MLXLLM in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9C7AEF82F69028500670AB2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9C7AF022F69028500670AB2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E9C7AEE52F69027F00670AB2 = {
+			isa = PBXGroup;
+			children = (
+				E9C7AEF02F69027F00670AB2 /* IphoneClaw */,
+				E9C7AEFE2F69028500670AB2 /* IphoneClawTests */,
+				E9C7AF082F69028500670AB2 /* IphoneClawUITests */,
+				E9C7AEEF2F69027F00670AB2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E9C7AEEF2F69027F00670AB2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E9C7AEEE2F69027F00670AB2 /* IphoneClaw.app */,
+				E9C7AEFB2F69028500670AB2 /* IphoneClawTests.xctest */,
+				E9C7AF052F69028500670AB2 /* IphoneClawUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E9C7AEED2F69027F00670AB2 /* IphoneClaw */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9C7AF0F2F69028500670AB2 /* Build configuration list for PBXNativeTarget "IphoneClaw" */;
+			buildPhases = (
+				E9C7AEEA2F69027F00670AB2 /* Sources */,
+				E9C7AEEB2F69027F00670AB2 /* Frameworks */,
+				E9C7AEEC2F69027F00670AB2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E9C7AEF02F69027F00670AB2 /* IphoneClaw */,
+			);
+			name = IphoneClaw;
+			packageProductDependencies = (
+				A1B2C3D42F6A000100000002 /* MLXLLM */,
+				A1B2C3D42F6A000100000003 /* MLXLMCommon */,
+				A1B2C3D42F6A000100000004 /* MLX */,
+			);
+			productName = IphoneClaw;
+			productReference = E9C7AEEE2F69027F00670AB2 /* IphoneClaw.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E9C7AEFA2F69028500670AB2 /* IphoneClawTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9C7AF122F69028500670AB2 /* Build configuration list for PBXNativeTarget "IphoneClawTests" */;
+			buildPhases = (
+				E9C7AEF72F69028500670AB2 /* Sources */,
+				E9C7AEF82F69028500670AB2 /* Frameworks */,
+				E9C7AEF92F69028500670AB2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E9C7AEFD2F69028500670AB2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E9C7AEFE2F69028500670AB2 /* IphoneClawTests */,
+			);
+			name = IphoneClawTests;
+			packageProductDependencies = (
+			);
+			productName = IphoneClawTests;
+			productReference = E9C7AEFB2F69028500670AB2 /* IphoneClawTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E9C7AF042F69028500670AB2 /* IphoneClawUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9C7AF152F69028500670AB2 /* Build configuration list for PBXNativeTarget "IphoneClawUITests" */;
+			buildPhases = (
+				E9C7AF012F69028500670AB2 /* Sources */,
+				E9C7AF022F69028500670AB2 /* Frameworks */,
+				E9C7AF032F69028500670AB2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E9C7AF072F69028500670AB2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E9C7AF082F69028500670AB2 /* IphoneClawUITests */,
+			);
+			name = IphoneClawUITests;
+			packageProductDependencies = (
+			);
+			productName = IphoneClawUITests;
+			productReference = E9C7AF052F69028500670AB2 /* IphoneClawUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E9C7AEE62F69027F00670AB2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					E9C7AEED2F69027F00670AB2 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					E9C7AEFA2F69028500670AB2 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = E9C7AEED2F69027F00670AB2;
+					};
+					E9C7AF042F69028500670AB2 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = E9C7AEED2F69027F00670AB2;
+					};
+				};
+			};
+			buildConfigurationList = E9C7AEE92F69027F00670AB2 /* Build configuration list for PBXProject "IphoneClaw" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E9C7AEE52F69027F00670AB2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A1B2C3D42F6A000100000001 /* XCRemoteSwiftPackageReference "mlx-swift-examples" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E9C7AEEF2F69027F00670AB2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E9C7AEED2F69027F00670AB2 /* IphoneClaw */,
+				E9C7AEFA2F69028500670AB2 /* IphoneClawTests */,
+				E9C7AF042F69028500670AB2 /* IphoneClawUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E9C7AEEC2F69027F00670AB2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9C7AEF92F69028500670AB2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9C7AF032F69028500670AB2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E9C7AEEA2F69027F00670AB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9C7AEF72F69028500670AB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9C7AF012F69028500670AB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E9C7AEFD2F69028500670AB2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E9C7AEED2F69027F00670AB2 /* IphoneClaw */;
+			targetProxy = E9C7AEFC2F69028500670AB2 /* PBXContainerItemProxy */;
+		};
+		E9C7AF072F69028500670AB2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E9C7AEED2F69027F00670AB2 /* IphoneClaw */;
+			targetProxy = E9C7AF062F69028500670AB2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E9C7AF0D2F69028500670AB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E9C7AF0E2F69028500670AB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E9C7AF102F69028500670AB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "OpenClaw needs calendar access to read and create events to help manage your schedule.";
+				INFOPLIST_KEY_NSContactsUsageDescription = "OpenClaw needs contacts access to search your contacts by name, phone number, or email.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "OpenClaw needs microphone access for voice input via speech recognition.";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "OpenClaw needs reminders access to view and create reminders for your tasks.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "OpenClaw uses on-device speech recognition to transcribe your voice input.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henrybrewer.IphoneClaw;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E9C7AF112F69028500670AB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "OpenClaw needs calendar access to read and create events to help manage your schedule.";
+				INFOPLIST_KEY_NSContactsUsageDescription = "OpenClaw needs contacts access to search your contacts by name, phone number, or email.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "OpenClaw needs microphone access for voice input via speech recognition.";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "OpenClaw needs reminders access to view and create reminders for your tasks.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "OpenClaw uses on-device speech recognition to transcribe your voice input.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henrybrewer.IphoneClaw;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E9C7AF132F69028500670AB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henrybrewer.IphoneClawTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IphoneClaw.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IphoneClaw";
+			};
+			name = Debug;
+		};
+		E9C7AF142F69028500670AB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henrybrewer.IphoneClawTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IphoneClaw.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IphoneClaw";
+			};
+			name = Release;
+		};
+		E9C7AF162F69028500670AB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henrybrewer.IphoneClawUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IphoneClaw;
+			};
+			name = Debug;
+		};
+		E9C7AF172F69028500670AB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D6P9AH6W43;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.henrybrewer.IphoneClawUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IphoneClaw;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E9C7AEE92F69027F00670AB2 /* Build configuration list for PBXProject "IphoneClaw" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9C7AF0D2F69028500670AB2 /* Debug */,
+				E9C7AF0E2F69028500670AB2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9C7AF0F2F69028500670AB2 /* Build configuration list for PBXNativeTarget "IphoneClaw" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9C7AF102F69028500670AB2 /* Debug */,
+				E9C7AF112F69028500670AB2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9C7AF122F69028500670AB2 /* Build configuration list for PBXNativeTarget "IphoneClawTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9C7AF132F69028500670AB2 /* Debug */,
+				E9C7AF142F69028500670AB2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9C7AF152F69028500670AB2 /* Build configuration list for PBXNativeTarget "IphoneClawUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9C7AF162F69028500670AB2 /* Debug */,
+				E9C7AF172F69028500670AB2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A1B2C3D42F6A000100000001 /* XCRemoteSwiftPackageReference "mlx-swift-examples" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-examples";
+			requirement = {
+				kind = exactVersion;
+				version = 2.29.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B2C3D42F6A000100000002 /* MLXLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D42F6A000100000001 /* XCRemoteSwiftPackageReference "mlx-swift-examples" */;
+			productName = MLXLLM;
+		};
+		A1B2C3D42F6A000100000003 /* MLXLMCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D42F6A000100000001 /* XCRemoteSwiftPackageReference "mlx-swift-examples" */;
+			productName = MLXLMCommon;
+		};
+		A1B2C3D42F6A000100000004 /* MLX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D42F6A000100000001 /* XCRemoteSwiftPackageReference "mlx-swift-examples" */;
+			productName = MLX;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E9C7AEE62F69027F00670AB2 /* Project object */;
+}
